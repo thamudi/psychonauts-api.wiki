@@ -1,7 +1,7 @@
 
 You mainly have two endpoints.
 
-### `/api/powers`
+## `/api/powers`
 
 This endpoint is used to fetch Psychonauts Psi-powers!
 
@@ -13,20 +13,20 @@ The endpoints support only two quires:
 
 Example:
 
-#### Get all powers:
+### Get all powers:
 ```
 https://psychonauts-api.vercel.app/api/powers
 ```
-#### Limit up to 2 powers:
+### Limit up to 2 powers:
 ```
 https://psychonauts-api.vercel.app/api/powers?limit=2
 ```
-#### Get pyrokinesis power
+### Get pyrokinesis power
 ```
 https://psychonauts-api.vercel.app/api/powers?name=pyro
 ```
 
-### `/api/characters`
+## `/api/characters`
 
 This endpoint is used to fetch Psychonauts characters.
 
@@ -40,15 +40,15 @@ The endpoints support only three quires:
 
 Example:
 
-#### Get all characters:
+### Get all characters:
 ```
 https://psychonauts-api.vercel.app/api/characters
 ```
-#### Limit up to 2 characters:
+### Limit up to 2 characters:
 ```
 https://psychonauts-api.vercel.app/api/characters?limit=5
 ```
-#### Get characters who are female only:
+### Get characters who are female only:
 **Note:** Only `female` and `male` are available for now.
 ```
 https://psychonauts-api.vercel.app/api/characters?gender=female
@@ -57,7 +57,7 @@ https://psychonauts-api.vercel.app/api/characters?gender=female
 ```
 https://psychonauts-api.vercel.app/api/characters?limit=5&gender=female
 ```
-#### Get the character Razputin: 
+### Get the character Razputin: 
 ```
 https://psychonauts-api.vercel.app/api/powers?name=raz
 ```
