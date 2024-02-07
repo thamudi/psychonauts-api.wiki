@@ -17,11 +17,11 @@ Example:
 ```
 https://psychonauts-api.vercel.app/api/powers
 ```
-### Limit up to 2 powers:
+### Limit:
 ```
 https://psychonauts-api.vercel.app/api/powers?limit=2
 ```
-### Get pyrokinesis power
+### Get power by name
 ```
 https://psychonauts-api.vercel.app/api/powers?name=pyro
 ```
@@ -44,20 +44,20 @@ Example:
 ```
 https://psychonauts-api.vercel.app/api/characters
 ```
-### Limit up to 2 characters:
+### Limit:
 ```
 https://psychonauts-api.vercel.app/api/characters?limit=5
 ```
-### Get characters who are female only:
+### Get characters based on gender:
 **Note:** Only `female` and `male` are available for now.
 ```
 https://psychonauts-api.vercel.app/api/characters?gender=female
 ```
-#### Get up to 2 characters who are female only:
+#### Get characters with gender and limit:
 ```
 https://psychonauts-api.vercel.app/api/characters?limit=5&gender=female
 ```
-### Get the character Razputin: 
+### Get a character by name: 
 ```
 https://psychonauts-api.vercel.app/api/powers?name=raz
 ```
