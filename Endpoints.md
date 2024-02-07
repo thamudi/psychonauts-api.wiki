@@ -53,7 +53,7 @@ https://psychonauts-api.vercel.app/api/characters?limit=5
 ```
 https://psychonauts-api.vercel.app/api/characters?gender=female
 ```
-#### Get characters with gender and limit:
+### Get characters with gender and limit:
 ```
 https://psychonauts-api.vercel.app/api/characters?limit=5&gender=female
 ```
