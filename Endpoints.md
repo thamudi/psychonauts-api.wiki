@@ -22,6 +22,7 @@ https://psychonauts-api.vercel.app/api/powers
 https://psychonauts-api.vercel.app/api/powers?limit=2
 ```
 ### Get power by name
+For more psi Powers suggestions search on: [Psychonauts Fandom wiki](https://psychonauts.fandom.com/wiki/PSI-Powers)
 ```
 https://psychonauts-api.vercel.app/api/powers?name=pyro
 ```
@@ -58,6 +59,7 @@ https://psychonauts-api.vercel.app/api/characters?gender=female
 https://psychonauts-api.vercel.app/api/characters?limit=5&gender=female
 ```
 ### Get a character by name: 
+For more characters suggestions search on: [Psychonauts Fandom wiki](https://psychonauts.fandom.com/wiki/Category:Characters)
 ```
 https://psychonauts-api.vercel.app/api/powers?name=raz
 ```
